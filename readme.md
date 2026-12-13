@@ -22,9 +22,6 @@ on another machine. Files are copies of the live configuration, not symlinks.
 | `mimeapps.list` | `~/.config/mimeapps.list` | Default application associations, including Firefox |
 | `git/config` | `~/.config/git/config` | Git identity, aliases, and preferences |
 
-Pre-Quattro configs (Hyprland `.conf`, Waybar, and SwayOSD) remain in the Git
-history before the Quattro migration.
-
 ## Personal hotkeys
 
 | Shortcut | Action |
