@@ -4,9 +4,6 @@
     "layout": {
       "center": [
         {
-          "id": "omarchy.indicators"
-        },
-        {
           "format": "dddd HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
@@ -16,18 +13,15 @@
           "id": "omarchy.keyboard-layout"
         },
         {
-          "id": "omarchy.weather"
-        },
-        {
           "id": "omarchy.system-update"
         },
         {
-          "id": "quickshell.spotify"
+          "id": "sid.agents"
         }
       ],
       "left": [
         {
-          "id": "omarchy.menu"
+          "id": "omarchy.monitor"
         },
         {
           "id": "omarchy.workspaces"
@@ -35,10 +29,14 @@
       ],
       "right": [
         {
+          "id": "quickshell.spotify"
+        },
+        {
           "id": "omarchy.tray"
         },
         {
-          "id": "omarchy.agents"
+          "id": "io.github.etroll.omarchy-airplay",
+          "audio": true
         },
         {
           "id": "omarchy.bluetooth"
@@ -51,9 +49,6 @@
         },
         {
           "id": "omarchy.audio"
-        },
-        {
-          "id": "omarchy.monitor"
         },
         {
           "id": "omarchy.power"
