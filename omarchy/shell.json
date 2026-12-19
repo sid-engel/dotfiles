@@ -1,22 +1,51 @@
 {
   "bar": {
-    "centerAnchor": "omarchy.clock",
+    "background": "opaque",
     "layout": {
       "center": [
         {
+          "id": "omarchy.clock",
           "format": "dddd HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
-        },
+        }
+      ],
+      "centerBegin": [
         {
-          "id": "omarchy.keyboard-layout"
+          "id": "sid.agents"
+        }
+      ],
+      "centerEnd": [
+        {
+          "cities": [
+            {
+              "name": "Denver",
+              "zone": "America/Denver"
+            },
+            {
+              "name": "Sao Paulo",
+              "zone": "America/Sao_Paulo"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            },
+            {
+              "name": "Dubai",
+              "zone": "Asia/Dubai"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            }
+          ],
+          "id": "omarchy.elsewhen"
         },
         {
           "id": "omarchy.system-update"
         },
         {
-          "id": "sid.agents"
+          "id": "sid.obsidian-tasks"
         }
       ],
       "left": [
@@ -35,8 +64,11 @@
           "id": "omarchy.tray"
         },
         {
-          "id": "io.github.etroll.omarchy-airplay",
-          "audio": true
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "audio": true,
+          "id": "io.github.etroll.omarchy-airplay"
         },
         {
           "id": "omarchy.bluetooth"
@@ -48,20 +80,31 @@
           "id": "io.github.grichard99.omaproton-vpn"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
-          "id": "omarchy.power"
+          "id": "omarchy.power",
+          "showPercentage": true
         }
-      ]
+      ],
+      "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
+  },
+  "dock": {
+    "visibility": "off"
   },
   "idle": {
     "lock": 99999,
     "screensaver": 99999
   },
-  "plugins": [],
+  "plugins": [
+    {
+      "id": "io.voxtype.settings"
+    }
+  ],
   "version": 1
 }

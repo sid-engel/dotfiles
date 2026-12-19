@@ -59,7 +59,7 @@ o.rebind(mod .. " + Q", "Close window", hl.dsp.window.close())
 o.rebind(mod .. " + T", "Terminal", { omarchy = "terminal" })
 o.rebind(mod .. " + S", "Omarchy menu", "omarchy-menu toggle")
 o.rebind(mod .. " + W", "Firefox", "firefox")
-o.rebind(mod .. " + F", "File manager", { launch = "nautilus --new-window" })
+o.rebind(mod .. " + F", "File manager", { omarchy = "files" })
 o.rebind(mod .. " + O", "Obsidian", { launch = "obsidian" })
 o.rebind(mod .. " + M", "Omarchy Spotify", "omarchy shell -q quickshell.spotify.player toggleFullPlayer")
 o.rebind(mod .. " + ESCAPE", "Lock system", "omarchy-system-lock")
@@ -86,4 +86,10 @@ for workspace = 1, 10 do
   local key = "code:" .. tostring(workspace + 9)
   o.rebind(mod .. " + " .. key, "Switch to workspace " .. workspace, hl.dsp.focus({ workspace = tostring(workspace) }))
   o.rebind(mod .. " + SHIFT + " .. key, "Move window to workspace " .. workspace, hl.dsp.window.move({ workspace = tostring(workspace) }))
+end
+
+-- Dictation keys from before Alt + Space and Right Alt became the defaults.
+-- Remove these lines to give the keys back to applications.
+if o.dictation_installed and o.dictation_installed() then
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
 end

@@ -17,9 +17,10 @@ on another machine. Files are copies of the live configuration, not symlinks.
 | `hypr/hyprsunset.conf` | `~/.config/hypr/hyprsunset.conf` | Night-light configuration, neutral by default |
 | `hypr/xdph.conf` | `~/.config/hypr/xdph.conf` | Screen-sharing portal and picker settings |
 | `hypr/.luarc.json` | `~/.config/hypr/.luarc.json` | Lua editor stubs and Hyprland globals |
-| `omarchy/shell.json` | `~/.config/omarchy/shell.json` | Top bar layout, widgets, and idle timers |
+| `omarchy/shell.json` | `~/.config/omarchy/shell.json` | Opaque top bar layout, world clocks, widgets, hidden dock, and idle timers |
 | `omarchy/plugins/sid.agents/` | `~/.config/omarchy/plugins/sid.agents/` | Custom Claude Code, Codex, and Fireworks usage widget |
-| `mimeapps.list` | `~/.config/mimeapps.list` | Default application associations, including Firefox |
+| `omarchy/plugins/sid.obsidian-tasks/` | `~/.config/omarchy/plugins/sid.obsidian-tasks/` | Obsi-Bar: check off today's Obsidian daily-note tasks from the bar |
+| `mimeapps.list` | `~/.config/mimeapps.list` | Default application associations, including Firefox (no Neovim text defaults) |
 | `git/config` | `~/.config/git/config` | Git identity, aliases, and preferences |
 
 ## Personal hotkeys
@@ -30,11 +31,12 @@ on another machine. Files are copies of the live configuration, not symlinks.
 | `ALT+T` | Terminal |
 | `ALT+S` | Omarchy menu |
 | `ALT+W` | Firefox |
-| `ALT+F` | File manager (Nautilus) |
+| `ALT+F` | File manager (Omarchy `files` action) |
 | `ALT+O` | Obsidian |
 | `ALT+M` | Spotify panel |
 | `ALT+Escape` | Lock system |
 | Hold `ALT+D` | Record dictation; release to transcribe |
+| `SUPER+CTRL+X` | Toggle dictation (legacy key, kept when dictation is installed) |
 | `ALT+I` | Toggle floating and center window |
 | `ALT+H/J/K/L` | Focus left/right/up/down |
 | `ALT+1` through `ALT+0` | Switch to workspace 1 through 10 |
@@ -62,6 +64,7 @@ copying. From this repository, restore the files you want:
 mkdir -p ~/.config/hypr ~/.config/omarchy/plugins ~/.config/git
 cp -a hypr/. ~/.config/hypr/
 cp -a omarchy/plugins/sid.agents ~/.config/omarchy/plugins/
+cp -a omarchy/plugins/sid.obsidian-tasks ~/.config/omarchy/plugins/
 cp -a omarchy/shell.json ~/.config/omarchy/shell.json
 cp -a mimeapps.list ~/.config/mimeapps.list
 cp -a git/config ~/.config/git/config
@@ -69,8 +72,10 @@ hyprctl reload
 hyprctl configerrors
 ```
 
-The saved bar also references Spotify, AirPlay, and Proton VPN plugins; install
-those separately when restoring the full layout. The agents widget requires
+The saved bar also references Spotify, AirPlay, Proton VPN, MV7+, and Voxtype
+settings plugins; install those separately when restoring the full layout.
+Obsi-Bar needs Obsidian with its CLI enabled; set the vault path in the widget's
+setup panel on the new machine (it is not stored in this repo). The agents widget requires
 Quickshell and Omarchy's bundled `omarchy-agent-usage-update` collectors.
 Install Codex through Omarchy and sign in on the new machine to populate usage.
 Credentials, session history, and generated usage records are not included.
